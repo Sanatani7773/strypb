@@ -1,0 +1,4 @@
+{
+  "pb1": "https://offers-juuuno.affise.com/postback?clickid={cid}&goal=1&revenue=0",
+  "pb2": "https://offers-juuuno.affise.com/postback?clickid={cid}&goal=trial_payment_successful&revenue=0"
+}
